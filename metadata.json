@@ -1,0 +1,6 @@
+{
+  "name": "GeanAI",
+  "description": "All-in-one AI workspace with chat, voice assistant, image generation, coding assistant, translation, study tools, file upload, and persistent chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
